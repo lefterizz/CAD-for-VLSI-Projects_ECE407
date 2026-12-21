@@ -1,14 +1,11 @@
 # Lab 2 – Shift Register Simulation
 
-## Overview
-
-Two VHDL testbenches drive a configurable shift register. They exercise loading and shifting test patterns while exposing control and output changes in simulation.
-
 ## Files
 
-- [Q3-test_shiftn.vhd](Q3-test_shiftn.vhd): first shift-register testbench.
-- [Q6-test_shiftn.vhd](Q6-test_shiftn.vhd): extended timing testbench with additional input patterns.
+- [shiftn.vhd](shiftn.vhd): configurable shift-register design.
+- [Q3-test_shiftn.vhd](Q3-test_shiftn.vhd): shift-register testbench.
+- [Q6-test_shiftn.vhd](Q6-test_shiftn.vhd): extended timing testbench.
 
 ## Simulation
 
-Compile the course-provided `ShiftN` design before the testbench. Run each bench separately, since both define `testbench`. Inspect the clock, clear, load, shift, direction, and output signals. The design file and waveforms are not included.
+Compile `shiftn.vhd` in a VHDL simulator before compiling one of the testbenches. Run them in separate work libraries or clean between them because both define `testbench`. Inspect clock, clear, load, shift, direction, and output. All VHDL for these runs is included; the simulator and generated waveforms are not.
