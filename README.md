@@ -2,22 +2,18 @@
 
 ## Overview
 
-VHDL design, simulation, and logic synthesis coursework from the University of Cyprus, Fall 2026. This repository contains selected source files and testbenches, not the written lab reports.
+VHDL design, simulation, and logic synthesis coursework from the University of Cyprus, Fall 2026. Each lab links its source and explains its run requirements.
 
-## Coding Exercises
+| Lab | Included in the repo | Needed separately |
+| --- | --- | --- |
+| [Lab 1](lab-1/) | Comparator and encoder designs and testbenches. | A VHDL simulator such as Cadence Xcelium. |
+| [Lab 2](lab-2/) | Shift-register design and both testbenches. | A VHDL simulator. Run the benches separately. |
+| [Lab 3](lab-3/) | VHDL source in [lab3_material](lab3_material/) and testbench and synthesis scripts in the lab folder. | A VHDL simulator for the register test; Cadence Genus and the external cell library for synthesis. |
+| [Lab 4](lab-4/) | [c17 benchmark VHDL](lab4_material/c17.vhd) and Part A synthesis scripts. | Cadence Genus and the external cell library. Part B is not included. |
+| [Lab 5](lab-5/) | c17 design, fault variants, and testbenches. | A VHDL simulator. Compile the matching circuit before running each bench. |
 
-| Folder | Implementation |
-| --- | --- |
-| [Lab 1](lab-1/) | Two-bit comparator and one-hot encoder, each with a VHDL testbench. |
-| [Lab 2](lab-2/) | Shift-register testbenches for loading, clearing, and shifting, including the timing exercise. |
-| [Lab 3](lab-3/) | Register testbench and Cadence Genus Tcl scripts for generic synthesis, technology mapping, and synthesis-effort comparisons. |
-| [Lab 4](lab-4/) | Tcl scripts for the Part A c17 synthesis and timing/area comparison. |
-| [Lab 5](lab-5/) | VHDL testbenches for exhaustive c17 testing, ATPG patterns, and fault-model simulation. |
+## External Library for Synthesis
 
-## Run Requirements
+The Lab 3 and Lab 4 Tcl scripts require `osu018_stdcells.lib`. It is not redistributed here. Obtain it from an authorized course or tool installation. Either place it at `$HOME/ece407/lab3/tutorial2/genus_tut/osu_stdcells/lib/tsmc018/signalstorm/osu018_stdcells.lib` or point each script’s `read_lib` command at your authorized local copy. Start Genus from the lab’s own folder so the relative VHDL paths resolve. Cadence tools and licenses are also not included.
 
-For Lab 1, compile each design with its matching testbench in a VHDL simulator such as Cadence Xcelium. Later testbenches require their corresponding course-supplied designs. Compile the two Lab 2 testbenches separately because both declare the same testbench entity. The synthesis scripts target Cadence Genus and require the lab circuit files and cell libraries; check the relative paths before running.
-
-## Repository Structure
-
-One folder per lab. Reports, submission archives, assignment sheets, generated outputs, and course-provided design files and tool libraries are not included.
+Reports, handouts, submission archives, and generated outputs are not included.
