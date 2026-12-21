@@ -17,3 +17,7 @@ VHDL design, simulation, and logic synthesis coursework from the University of C
 The Lab 3 and Lab 4 Tcl scripts require `osu018_stdcells.lib`. It is not redistributed here. Obtain it from an authorized course or tool installation. Either place it at `$HOME/ece407/lab3/tutorial2/genus_tut/osu_stdcells/lib/tsmc018/signalstorm/osu018_stdcells.lib` or point each script’s `read_lib` command at your authorized local copy. Start Genus from the lab’s own folder so the relative VHDL paths resolve. Cadence tools and licenses are also not included.
 
 Reports, handouts, submission archives, and generated outputs are not included.
+
+## Why the Lab 3 and Lab 4 material folders are at the root
+
+`lab3_material/` and `lab4_material/` contain the VHDL sources for Labs 3 and 4, respectively. They sit beside `lab-3/` and `lab-4/` because the original Genus scripts load VHDL using `../lab3_material/` and `../lab4_material/`. Start Genus from the corresponding lab folder and leave the material directories at the repository root so those paths resolve unchanged.
