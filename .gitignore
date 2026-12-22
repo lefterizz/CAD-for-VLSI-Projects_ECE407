@@ -1,0 +1,20 @@
+# Xcelium and SimVision
+xcelium.d/
+.simvision/
+*.shm/
+*.vcd
+xrun.*
+xcelium.*
+
+# Genus reports and exported designs
+genus.cmd*
+genus.log*
+*.rpt
+Mult8_gen.v
+Mult8_map.v
+c17_PART_A_synth_map.v
+
+# Local library and submission files
+osu_stdcells/
+osu018_stdcells.lib
+*.zip
